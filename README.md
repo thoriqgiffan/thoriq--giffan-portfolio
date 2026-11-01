@@ -10,12 +10,12 @@ Graduate of International Relations, Universitas Andalas (2025), with over three
 ---
 
 ## Research Areas
-- South-South and Triangular Cooperation (SSTC)
-- Indonesian Foreign Policy and Development Cooperation
+- Indigenous Rights and Environmental Justice
 - Climate Governance and Environmental Policy
-- UMKM and Local Economic Development
+- Customary Institutions and Local Democracy in Minangkabau
 - Gender, Disability, and Social Inclusion (GEDSI)
-- Maritime Policy and Shipbuilding Strategy
+- Peacebuilding and Indonesian Foreign Policy
+- Regionalism and Diplomacy
 
 ---
 
