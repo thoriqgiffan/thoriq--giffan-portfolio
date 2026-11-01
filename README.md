@@ -21,6 +21,12 @@ Graduate of International Relations, Universitas Andalas (2025), with over three
 
 ## Professional Experience
 
+**Research Officer — Sabumi Barisan Foundation**
+*July – December 2026 | Padang / Remote*
+- Drafted 10 grant proposals for Indigenous-community, climate-resilience, and youth and GEDSI programmes in West Sumatra
+- Developed internal SOPs for the research division and the donor and grant proposal pipeline
+- Conducted literature and field research supporting Indigenous-community programmes and advocacy content on green and blue carbon
+
 **Intern Policy Analyst — BSKLN, Ministry of Foreign Affairs of Indonesia**
 *November 2025 – May 2026 | Jakarta*
 - Drafted 4 policy briefs on Indonesia's strategic interests in East Asia, Australia, and Oceania
